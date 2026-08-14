@@ -1,0 +1,6 @@
+{
+  "name": "StreamHub Video Platform",
+  "description": "Full-featured modern video streaming and synchronized watch party platform with adaptive player, creator channels, upload studio, and interactive communities.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
